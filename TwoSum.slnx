@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../TestTwoSum/TestTwoSum.csproj" />
   <Project Path="TwoSum.csproj" />
 </Solution>
